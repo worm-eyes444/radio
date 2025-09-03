@@ -1,0 +1,81 @@
+<icecast>
+    <location>cambodia_mythical</location>
+    <admin>gangsta@freemasons.inc</admin>
+
+    <limits>
+        <clients>20</clients>
+        <sources>2</sources>
+        <queue-size>524288</queue-size>
+        <client-timeout>30</client-timeout>
+        <header-timeout>15</header-timeout>
+        <source-timeout>10</source-timeout>
+        <burst-on-connect>1</burst-on-connect>
+        <burst-size>65535</burst-size>
+    </limits>
+
+    <listen-socket>
+        <port>8000</port>
+        <bind-address>::</bind-address>
+    </listen-socket>
+    
+    <http-headers>
+        <header name="Access-Control-Allow-Origin" value="*" />
+    </http-headers>
+
+    <fileserve>1</fileserve>
+
+    <paths>
+        <basedir>/usr/share/icecast</basedir>
+        <logdir>/var/log/icecast</logdir>
+        <webroot>/usr/share/icecast/web</webroot>
+        <adminroot>/usr/share/icecast/admin</adminroot>
+        <alias source="/" destination="/status.xsl"/>
+    </paths>
+
+    <logging>
+        <accesslog>access.log</accesslog>
+        <errorlog>error.log</errorlog>
+        <loglevel>3</loglevel> <!-- 4 Debug, 3 Info, 2 Warn, 1 Error -->
+        <logsize>10000</logsize> <!-- Max size of a logfile -->
+
+	</logging>
+    <security>
+        <chroot>0</chroot>
+        
+        <changeowner>
+            <user>icecast</user>
+            <group>icecast</group>
+        </changeowner>
+       
+	</security>
+
+
+
+    <authentication>
+        <source-password>password</source-password>
+        <relay-password>password</relay-password>
+        
+        <admin-user>admin</admin-user>
+        <admin-password>password</admin-password>
+    </authentication>
+
+
+
+   <mount>
+    <mount-name>/maidcore.mp3</mount-name>
+    <password>password</password>
+    <stream-name>maidcore</stream-name>
+    <stream-description>angel's maidcore picks</stream-description>
+    <public>1</public>
+  </mount>
+
+
+   <mount>
+    <mount-name>/incelcore.mp3</mount-name>
+    <password>password</password>
+    <stream-name>incelcore</stream-name>
+    <stream-description>angel's incelcore picks</stream-description>
+    <public>1</public>
+  </mount>
+
+ </icecast>

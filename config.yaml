@@ -1,0 +1,20 @@
+icecast:
+   admin_name: admin
+   admin_pass: password
+mpd_pass: password
+
+stations:
+  - name: maidcore
+    playlist: "https://soundcloud.com/angelwithashotgvn/sets/maidcore"
+    desc: angel's maidcore picks 
+    genre: maidcore
+    port: 6001
+
+
+  - name: incelcore
+    playlist: "https://soundcloud.com/angelwithashotgvn/sets/hurt-myself-and-others-around"
+    desc: angel's incelcore picks 
+    genre: incelcore
+    port: 6002
+
+
