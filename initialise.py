@@ -62,7 +62,7 @@ audio_output {{
     type        "shout"
     name        "{name}"
     host        "localhost"
-    port        "8000"
+    port        "8123"
     mount       "/{name}.mp3"
     user        "source"
     password    "{mpd_pass}"

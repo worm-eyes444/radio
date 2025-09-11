@@ -12,6 +12,6 @@ python3 sync_playlists.py
 systemctl enable cronie.service
 systemctl start cronie.service
 
-cp sync_playlists.py /etc/cron.daily/sync_playlists.py
+sudo cp sync_playlists.py /etc/cron.daily/sync_playlists.py
 
 

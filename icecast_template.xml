@@ -1,6 +1,6 @@
 <icecast>
     <location>cambodia_mythical</location>
-    <admin>gangsta@freemasons.inc</admin>
+    <admin>gangsta@illuminati.inc</admin>
 
     <limits>
         <clients>20</clients>
@@ -14,7 +14,7 @@
     </limits>
 
     <listen-socket>
-        <port>8000</port>
+        <port>8123</port>
         <bind-address>::</bind-address>
     </listen-socket>
     
